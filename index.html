@@ -199,46 +199,49 @@
                 </p>
 
                 <!-- Value Highlights Pills -->
-                <div class="pt-2 flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-xs sm:text-sm text-slate-300">
+                <div class="pt-2 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5 text-xs sm:text-sm text-slate-300">
                     <div class="flex items-center gap-1.5 bg-slate-800/70 border border-slate-700/60 px-3 py-1.5 rounded-lg">
                         <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                        <span>ไม่ต้องลงโปรแกรม</span>
+                        <span>ปรับราคา 6 ภูมิภาคไทย</span>
                     </div>
                     <div class="flex items-center gap-1.5 bg-slate-800/70 border border-slate-700/60 px-3 py-1.5 rounded-lg">
                         <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                        <span>เปิดได้ทั้งมือถือ & คอม</span>
+                        <span>1 คอม + 1 มือถือ ตลอดชีพ</span>
                     </div>
                     <div class="flex items-center gap-1.5 bg-slate-800/70 border border-slate-700/60 px-3 py-1.5 rounded-lg">
                         <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                        <span>สูตรคำนวณมาตรฐานวิศวกรรม</span>
+                        <span>โหมดกลางแจ้งสู้แดด</span>
                     </div>
                     <div class="flex items-center gap-1.5 bg-slate-800/70 border border-slate-700/60 px-3 py-1.5 rounded-lg">
                         <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                        <span>ส่งออกเอกสารได้ทันที</span>
+                        <span>ออกใบเสนอราคา PDF & Excel ทันที</span>
                     </div>
                 </div>
 
                 <!-- Main Call to Actions -->
-                <div class="pt-6 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <div class="pt-6 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                    <button type="button" onclick="scrollToPricing()"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-prompt font-extrabold text-base sm:text-lg px-8 py-4 rounded-xl shadow-glow hover:shadow-amber-500/50 transition duration-300 transform hover:-translate-y-1">
+                        <span>⚡ ดูราคาแพ็กเกจ & สั่งซื้อ (เริ่มต้น ฿890)</span>
+                        <svg class="w-5 h-5 text-slate-950" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+
                     <a href="https://kanpisek111-kpn.github.io/construction-boq-app/" target="_blank" rel="noopener noreferrer"
-                       class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-prompt font-bold text-lg px-8 py-4 rounded-xl shadow-glow hover:shadow-amber-500/50 transition duration-300 transform hover:-translate-y-1">
-                        <svg class="w-6 h-6 text-slate-900" fill="currentColor" viewBox="0 0 20 20">
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-800/90 hover:bg-slate-700 border border-amber-500/40 text-amber-300 hover:text-white font-prompt font-semibold text-base px-6 py-4 rounded-xl transition duration-300">
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
                             <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"></path>
                         </svg>
-                        <span>เปิดทดลองใช้งานโปรแกรมฟรี</span>
+                        <span>ทดลองใช้เดโม่ฟรี</span>
                     </a>
 
                     <a href="#demo"
-                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-white font-prompt font-medium text-base px-6 py-4 rounded-xl transition duration-300">
-                        <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
-                        </svg>
-                        <span>ทดลองคำนวณงบหน้าเว็บ</span>
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-800/60 hover:bg-slate-700 border border-slate-700 text-slate-200 font-prompt font-medium text-sm sm:text-base px-5 py-4 rounded-xl transition duration-300">
+                        <span>🧮 คำนวณงบ 6 ภูมิภาค</span>
                     </a>
                 </div>
 
                 <div class="text-xs text-slate-400 pt-1">
-                    * ไม่ต้องผูกบัตรเครดิต • เข้าใช้งานผ่านเว็บบราวเซอร์ได้ทันที
+                    * จ่ายครั้งเดียวใช้ได้ตลอดชีพ ไม่มีรายเดือน • ไม่ต้องลงโปรแกรม เปิดใช้งานผ่านเว็บได้ทันที
                 </div>
             </div>
 
@@ -496,68 +499,319 @@
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Feature 1 -->
                 <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:shadow-card hover:border-amber-400 transition duration-300">
-                    <div class="w-12 h-12 rounded-xl bg-amber-500 text-white flex items-center justify-center mb-5 shadow-md shadow-amber-500/20">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-amber-500 text-white flex items-center justify-center shadow-md shadow-amber-500/20">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <span class="text-[11px] font-prompt font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700">ทุกแพ็กเกจ</span>
                     </div>
-                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">คำนวณ BOQ แยกหมวดหมู่อัตโนมัติ</h3>
+                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">BOQ 10 หมวด + เครื่องคิดเลขย่อย 12 หมวด</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        จัดหมวดหมู่งานอย่างเป็นระบบ ทั้งงานเตรียมการ, โครงสร้าง, สถาปัตย์, ไฟฟ้า, ประปา-สุขาภิบาล แยกค่าวัสดุและค่าแรงชัดเจนตามมาตรฐานงานก่อสร้าง
+                        ถอดปริมาณเหล็ก คอนกรีต หลังคา ก่อฉาบ ปูกระเบื้อง สี ฝ้าเพดาน ไฟฟ้า สุขาภิบาล พร้อมระบบ Auto-Scale ปรับขนาดบ้านแล้วคำนวณใหม่อัตโนมัติ
                     </p>
                 </div>
 
                 <!-- Feature 2 -->
                 <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:shadow-card hover:border-amber-400 transition duration-300">
-                    <div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center mb-5 shadow-md shadow-blue-500/20">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-md shadow-blue-500/20 text-xl">
+                            🗺️
+                        </div>
+                        <span class="text-[11px] font-prompt font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700">ฟีเจอร์ใหม่!</span>
                     </div>
-                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">ระบบบริหารและแบ่งงวดงานอัจฉริยะ</h3>
+                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">ฐานราคา 6 ภูมิภาค & คลังราคา 43 รายการ</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        วางแผนการเบิกเงินค่างวดอย่างแม่นยำ กำหนด % ค่างวดผูกกับความคืบหน้าของงานจริง ช่วยให้กระแสเงินสด (Cash Flow) หมุนเวียนคล่องตัว ไม่สะดุด
+                        ปรับฐานราคาวัสดุ-ค่าแรงอัตโนมัติตาม 6 โซนของไทย (กทม./กลาง-ตะวันออก/เหนือ/อีสาน/ใต้/พื้นที่พิเศษ-เกาะ) พร้อมคลัง Master Rates ส่วนตัว แยกภูมิภาคแต่ละโครงการได้อิสระ
                     </p>
                 </div>
 
                 <!-- Feature 3 -->
-                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:shadow-card hover:border-amber-400 transition duration-300">
-                    <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center mb-5 shadow-md shadow-emerald-500/20">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:shadow-card hover:border-indigo-400 transition duration-300">
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-md shadow-indigo-500/20 text-xl">
+                            🤖
+                        </div>
+                        <span class="text-[11px] font-prompt font-bold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700">VIP Corporate</span>
                     </div>
-                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">คำนวณกำไร & ค่าดำเนินการ Real-time</h3>
+                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">AI สแกนแปลนบ้าน & AI ตรวจจับจุดพลาด BOQ</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        ปรับ % กำไรที่ต้องการ (Profit Margin), ค่าดำเนินงาน (Overhead), และภาษีมูลค่าเพิ่ม (VAT) ได้ทันที เห็นผลกำไรสุทธิก่อนเซ็นสัญญา ปิดประตูขาดทุน
+                        อัปโหลดภาพแปลนให้ Gemini AI ช่วยถอดปริมาณเบื้องต้น และสั่ง AI ตรวจสอบรายการตกหล่น (เช่น ลืมเหล็กปลอก ไม้แบบ คานทับหลัง) ตามมาตรฐาน วสท. ก่อนยื่นราคา
                     </p>
                 </div>
 
                 <!-- Feature 4 -->
                 <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:shadow-card hover:border-amber-400 transition duration-300">
-                    <div class="w-12 h-12 rounded-xl bg-purple-600 text-white flex items-center justify-center mb-5 shadow-md shadow-purple-500/20">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center shadow-md shadow-emerald-500/20 text-xl">
+                            📅
+                        </div>
+                        <span class="text-[11px] font-prompt font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">Pro & VIP</span>
                     </div>
-                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">ฐานข้อมูลวัสดุ & อัปเดตราคาได้เอง</h3>
+                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">งวดงาน + แผนงาน Gantt & สั่งซื้อวัสดุ PO</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        มีหมวดรายการวัสดุพื้นฐานพร้อมหน่วยนับให้เลือกใช้ สามารถแก้ไขราคาต่อหน่วยตามร้านวัสดุก่อสร้างในพื้นที่ของคุณได้อย่างอิสระ
+                        วางแผนการเบิกค่างวดให้เงินหมุนไม่ตึง ดูไทม์ไลน์ก่อสร้าง Gantt Chart คุมวันส่งมอบ พร้อมใบสั่งซื้อวัสดุหน้างาน (Jobsite PO) เช็กตัดยอดของเข้าไซต์ครบจบ
                     </p>
                 </div>
 
                 <!-- Feature 5 -->
                 <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:shadow-card hover:border-amber-400 transition duration-300">
-                    <div class="w-12 h-12 rounded-xl bg-rose-600 text-white flex items-center justify-center mb-5 shadow-md shadow-rose-500/20">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-rose-600 text-white flex items-center justify-center shadow-md shadow-rose-500/20 text-xl">
+                            📄
+                        </div>
+                        <span class="text-[11px] font-prompt font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-700">ปิดงานไว</span>
                     </div>
-                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">ออกรายงานส่งลูกค้า สวยงาม พร้อมพิมพ์</h3>
+                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">ใบเสนอราคา PDF (White-label) & คุมต้นทุนจริง</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        สร้างใบเสนอราคาและรายงานแจกแจง BOQ ส่งให้เจ้าของบ้านหรือธนาคารได้ทันที ดีไซน์เอกสารเรียบหรู สร้างความน่าเชื่อถือ ปิดการขายง่ายขึ้น
+                        พิมพ์ใบเสนอราคาใส่โลโก้และชื่อบริษัทของคุณเอง ส่งลูกค้าหรือธนาคารได้ทันที Export Excel (.xlsx) ไม่จำกัด พร้อมระบบบันทึกค่าใช้จ่ายจริงและแนบสลิปเทียบงบ (VIP)
                     </p>
                 </div>
 
                 <!-- Feature 6 -->
                 <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:shadow-card hover:border-amber-400 transition duration-300">
-                    <div class="w-12 h-12 rounded-xl bg-cyan-600 text-white flex items-center justify-center mb-5 shadow-md shadow-cyan-500/20">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-cyan-600 text-white flex items-center justify-center shadow-md shadow-cyan-500/20 text-xl">
+                            ☀️
+                        </div>
+                        <span class="text-[11px] font-prompt font-bold px-2.5 py-0.5 rounded-full bg-cyan-100 text-cyan-800">ออกแบบเพื่อหน้างาน</span>
                     </div>
-                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">รองรับทุกอุปกรณ์ เปิดผ่านเว็บได้ทันที</h3>
+                    <h3 class="font-prompt font-bold text-xl text-slate-900 mb-2">โหมดกลางแจ้งสู้แดด & สำรองข้ามเครื่อง 1 คลิก</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        ไม่เปลืองพื้นที่เครื่อง ไม่ติดปัญหา Windows/Mac เปิดผ่าน Chrome, Safari บนมือถือ แท็บเล็ต หรือโน้ตบุ๊กขณะอยู่หน้างานได้ทันที
+                        เปิดมือถือดูกลางแดดหน้าไซต์งานชัดเจนด้วย High-Contrast Daylight Mode พร้อมย้ายข้อมูลโครงการทั้งหมดระหว่าง PC กับมือถือใน 1 คลิกผ่านไฟล์ .boqbackup.json
                     </p>
+                </div>
+            </div>
+
+            <!-- REAL APP PREVIEW SHOWCASE (INTERACTIVE TABS) -->
+            <div class="mt-20 bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-800 shadow-2xl text-white">
+                <div class="text-center max-w-3xl mx-auto mb-8">
+                    <span class="text-xs font-bold font-prompt text-amber-400 uppercase tracking-wider bg-amber-500/15 border border-amber-400/30 px-3 py-1 rounded-full">
+                        👀 ส่องหน้าตาเอกสารและเครื่องมือจริงในระบบ
+                    </span>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold font-prompt text-white mt-3">
+                        ดูตัวอย่างผลงานที่คุณจะส่งให้ลูกค้าและใช้คุมหน้างานจริง
+                    </h3>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-2">
+                        กดสลับแท็บด้านล่างเพื่อดูตัวอย่างใบเสนอราคา PDF, ระบบ 6 ภูมิภาค, AI ตรวจ BOQ และแผนงาน Gantt
+                    </p>
+                </div>
+
+                <!-- Preview Tabs -->
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8">
+                    <button type="button" onclick="switchPreviewTab('pdf')" id="previewTab-pdf"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-prompt font-bold bg-amber-500 text-slate-950 shadow-md transition">
+                        📄 ใบเสนอราคา PDF (White-label)
+                    </button>
+                    <button type="button" onclick="switchPreviewTab('region')" id="previewTab-region"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-prompt font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700 transition">
+                        🗺️ 6 ภูมิภาค & โหมดสู้แดด
+                    </button>
+                    <button type="button" onclick="switchPreviewTab('ai')" id="previewTab-ai"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-prompt font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700 transition">
+                        🤖 AI ตรวจจุดพลาด BOQ (วสท.)
+                    </button>
+                    <button type="button" onclick="switchPreviewTab('gantt')" id="previewTab-gantt"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-prompt font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700 transition">
+                        📅 Gantt Chart & คุมต้นทุนจริง
+                    </button>
+                </div>
+
+                <!-- Preview Panel 1: PDF Quotation -->
+                <div id="previewPanel-pdf" class="grid lg:grid-cols-5 gap-6 items-center">
+                    <div class="lg:col-span-3 bg-white text-slate-800 rounded-2xl p-5 sm:p-6 shadow-2xl border border-slate-200 text-xs font-sarabun">
+                        <div class="flex justify-between items-start pb-4 border-b-2 border-slate-900">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-lg bg-slate-900 text-amber-400 font-prompt font-extrabold flex items-center justify-center text-sm shrink-0">
+                                    LOGO
+                                </div>
+                                <div>
+                                    <div class="font-prompt font-bold text-slate-900 text-sm">หจก. ช่างไทย คอนสตรัคชั่น (ใส่ชื่อบริษัทคุณได้)</div>
+                                    <div class="text-[11px] text-slate-500">เลขประจำตัวผู้เสียภาษี 0105566XXXXXX • โทร. 08X-XXX-XXXX</div>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div class="font-prompt font-extrabold text-amber-600 text-base">ใบเสนอราคา / BOQ</div>
+                                <div class="text-[10px] text-slate-500 font-mono">QT-2026-089 • ยืนราคา 30 วัน</div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3 py-3 text-[11px] bg-slate-50 px-3 rounded-lg my-3">
+                            <div><span class="text-slate-500">ลูกค้า:</span> <strong>คุณสมศักดิ์ สุขเจริญ</strong></div>
+                            <div><span class="text-slate-500">โครงการ:</span> <strong>บ้านพักอาศัย คสล. 2 ชั้น (180 ตร.ม.)</strong></div>
+                        </div>
+                        <table class="w-full text-[11px] mb-3">
+                            <thead class="bg-slate-900 text-white font-prompt">
+                                <tr>
+                                    <th class="py-1.5 px-2 text-left">หมวดงานหลัก</th>
+                                    <th class="py-1.5 px-2 text-right">ค่าวัสดุ</th>
+                                    <th class="py-1.5 px-2 text-right">ค่าแรง</th>
+                                    <th class="py-1.5 px-2 text-right">รวมสุทธิ</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr><td class="py-1.5 px-2 font-medium">1. งานเตรียมการ & ฐานรากเสาเข็ม</td><td class="py-1.5 px-2 text-right">215,000</td><td class="py-1.5 px-2 text-right">85,000</td><td class="py-1.5 px-2 text-right font-bold">300,000</td></tr>
+                                <tr><td class="py-1.5 px-2 font-medium">2. งานโครงสร้าง คสล. & หลังคา</td><td class="py-1.5 px-2 text-right">780,000</td><td class="py-1.5 px-2 text-right">310,000</td><td class="py-1.5 px-2 text-right font-bold">1,090,000</td></tr>
+                                <tr><td class="py-1.5 px-2 font-medium">3. งานสถาปัตย์ ก่อฉาบ พื้น สี ประตู</td><td class="py-1.5 px-2 text-right">890,000</td><td class="py-1.5 px-2 text-right">420,000</td><td class="py-1.5 px-2 text-right font-bold">1,310,000</td></tr>
+                                <tr><td class="py-1.5 px-2 font-medium">4. งานระบบไฟฟ้า & ประปาสุขาภิบาล</td><td class="py-1.5 px-2 text-right">365,000</td><td class="py-1.5 px-2 text-right">185,000</td><td class="py-1.5 px-2 text-right font-bold">550,000</td></tr>
+                            </tbody>
+                        </table>
+                        <div class="flex justify-between items-center bg-amber-50 border border-amber-200 rounded-lg px-3 py-2 font-prompt">
+                            <span class="text-slate-700 font-semibold">รวมมูลค่าสุทธิ (รวม Overhead + VAT 7%)</span>
+                            <span class="text-base font-extrabold text-amber-700">฿3,720,925.00</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 mt-4 pt-3 border-t border-slate-200 text-center text-[10px] text-slate-500">
+                            <div>ลงชื่อ ..........................................<br>ผู้เสนอราคา (บริษัท/ผู้รับเหมา)</div>
+                            <div>ลงชื่อ ..........................................<br>ผู้อนุมัติสั่งจ้าง (เจ้าของโครงการ)</div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2 space-y-4">
+                        <h4 class="font-prompt font-bold text-xl text-amber-400">เอกสารดูเป็นมืออาชีพ ปิดการขายลูกค้าได้ง่ายกว่าเดิม 3 เท่า</h4>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            เจ้าของบ้านและธนาคารชอบเอกสารที่มีโครงสร้างชัดเจน แยกค่าวัสดุ-ค่าแรง พร้อมตารางงวดเบิกเงินและช่องเซ็นอนุมัติครบถ้วน
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-300">
+                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> อัปโหลดโลโก้ & ใส่ชื่อบริษัทของคุณเองได้ (White-label)</li>
+                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> แนบตารางแบ่งงวดงาน 3-6 งวดต่อท้ายใบเสนอราคาอัตโนมัติ</li>
+                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> สั่งพิมพ์ A4 / เซฟ PDF หรือ Export Excel (.xlsx) ส่ง LINE ได้ทันที</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Preview Panel 2: 6 Regions & Daylight Mode -->
+                <div id="previewPanel-region" class="hidden grid lg:grid-cols-5 gap-6 items-center">
+                    <div class="lg:col-span-3 space-y-4">
+                        <div class="bg-slate-800/90 border border-slate-700 rounded-2xl p-5">
+                            <div class="text-xs font-prompt font-bold text-amber-300 mb-3">🗺️ ตัวคูณฐานราคาวัสดุ-ค่าแรงอัตโนมัติ 6 ภูมิภาคของไทย</div>
+                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs font-prompt">
+                                <div class="bg-slate-900 border border-amber-500/50 rounded-xl p-3">
+                                    <div class="text-white font-bold">กทม. & ปริมณฑล</div>
+                                    <div class="text-amber-400 text-[11px] mt-0.5">ฐานมาตรฐาน 1.00x</div>
+                                </div>
+                                <div class="bg-slate-900 border border-slate-700 rounded-xl p-3">
+                                    <div class="text-white font-bold">กลาง & ตะวันออก</div>
+                                    <div class="text-sky-400 text-[11px] mt-0.5">ปรับอัตโนมัติ 0.98x</div>
+                                </div>
+                                <div class="bg-slate-900 border border-slate-700 rounded-xl p-3">
+                                    <div class="text-white font-bold">ภาคเหนือ</div>
+                                    <div class="text-emerald-400 text-[11px] mt-0.5">ปรับอัตโนมัติ 0.95x</div>
+                                </div>
+                                <div class="bg-slate-900 border border-slate-700 rounded-xl p-3">
+                                    <div class="text-white font-bold">ภาคอีสาน</div>
+                                    <div class="text-emerald-400 text-[11px] mt-0.5">ปรับอัตโนมัติ 0.94x</div>
+                                </div>
+                                <div class="bg-slate-900 border border-slate-700 rounded-xl p-3">
+                                    <div class="text-white font-bold">ภาคใต้</div>
+                                    <div class="text-orange-400 text-[11px] mt-0.5">ปรับอัตโนมัติ 1.05x</div>
+                                </div>
+                                <div class="bg-slate-900 border border-rose-500/40 rounded-xl p-3">
+                                    <div class="text-white font-bold">เกาะ / พื้นที่พิเศษ</div>
+                                    <div class="text-rose-400 text-[11px] mt-0.5">ค่าขนส่ง+แรง 1.18x</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white text-slate-950 rounded-2xl p-4 border-4 border-amber-400 flex items-center justify-between gap-3">
+                            <div>
+                                <div class="font-prompt font-black text-sm">☀️ High-Contrast Daylight Mode (โหมดสู้แดดหน้างาน)</div>
+                                <div class="text-xs text-slate-700 mt-0.5">พื้นหลังขาวสว่าง ตัวอักษรดำเข้ม ตัดขอบชัดเจน อ่านตัวเลขกลางแดดจ้าได้สบายตา</div>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-slate-950 text-amber-400 font-prompt font-bold text-xs shrink-0">เปิดใช้งานได้ 1 คลิก</span>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2 space-y-4">
+                        <h4 class="font-prompt font-bold text-xl text-sky-400">รับงานข้ามจังหวัดหรือเกาะก็ตีราคาไม่พลาด</h4>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            ค่าแรงช่างและค่าขนส่งวัสดุกทม. อีสาน และภาคใต้/เกาะต่างกันถึง 15-25% ระบบช่วยปรับฐานราคาให้ทันที พร้อมคลัง Master Rates ส่วนตัว 43 รายการ
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-300">
+                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Starter ใช้ได้ครบทั้ง 6 ภูมิภาค + โหมดสู้แดด</li>
+                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Pro/VIP แยกภูมิภาคแต่ละโครงการอิสระ ไม่ตีกัน</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Preview Panel 3: AI BOQ Sanity Check -->
+                <div id="previewPanel-ai" class="hidden grid lg:grid-cols-5 gap-6 items-center">
+                    <div class="lg:col-span-3 bg-slate-950 border border-indigo-500/40 rounded-2xl p-5 space-y-3.5">
+                        <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                            <div class="font-prompt font-bold text-sm text-indigo-300">🤖 รายงานตรวจสอบ BOQ ตามมาตรฐาน วสท.</div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 font-prompt font-bold text-xs border border-emerald-500/30">คะแนนความสมบูรณ์: 86/100</span>
+                        </div>
+                        <div class="space-y-2.5 text-xs font-sarabun">
+                            <div class="bg-rose-950/50 border border-rose-500/40 rounded-xl p-3 flex items-center justify-between gap-2">
+                                <div>
+                                    <div class="font-prompt font-bold text-rose-300">⚠️ ตรวจพบ: มีงานก่อผนังอิฐมวลเบา แต่ยังไม่มี "เสาเอ็น-คานทับหลัง"</div>
+                                    <div class="text-slate-400 mt-0.5">หากลืมคิดอาจขาดทุนค่าวัสดุ-ค่าแรงส่วนนี้ ~18,500 บาท</div>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-rose-600 text-white font-prompt font-bold text-[11px] shrink-0">+ เพิ่มอัตโนมัติ</span>
+                            </div>
+                            <div class="bg-amber-950/40 border border-amber-500/40 rounded-xl p-3 flex items-center justify-between gap-2">
+                                <div>
+                                    <div class="font-prompt font-bold text-amber-300">⚡ แจ้งเตือน: ยังไม่พบรายการ "ลวดผูกเหล็ก & เหล็กปลอก RB6"</div>
+                                    <div class="text-slate-400 mt-0.5">ระบบคำนวณสัดส่วนจากน้ำหนักเหล็กหลักให้อัตโนมัติ</div>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-amber-500 text-slate-950 font-prompt font-bold text-[11px] shrink-0">+ เพิ่มอัตโนมัติ</span>
+                            </div>
+                            <div class="bg-emerald-950/40 border border-emerald-500/30 rounded-xl p-3 text-emerald-300">
+                                ✓ ผ่านเกณฑ์: อัตราส่วนค่าแรง/ค่าวัสดุ และราคาต่อ ตร.ม. อยู่ในเกณฑ์ปลอดภัยมีกำไร
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2 space-y-4">
+                        <h4 class="font-prompt font-bold text-xl text-indigo-300">เหมือนมีวิศวกรประเมินราคามืออาชีพช่วยเช็กงานก่อนยื่นซอง</h4>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            ลดความผิดพลาดจากการลืมรายการย่อยที่ทำให้ผู้รับเหมาขาดทุนหลักหมื่น-หลักแสน พร้อมระบบสแกนภาพแบบแปลนบ้านด้วย Gemini AI ถอดพื้นที่เบื้องต้นได้ในไม่กี่วินาที
+                        </p>
+                        <div class="text-xs font-prompt text-indigo-300 bg-indigo-500/10 border border-indigo-500/30 px-3 py-2 rounded-xl">
+                            💎 ฟีเจอร์ AI สแกนแปลน & AI ตรวจ BOQ ปลดล็อกครบ 100% ในแพ็กเกจ VIP Corporate (฿2,990)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Preview Panel 4: Gantt & Actual Cost -->
+                <div id="previewPanel-gantt" class="hidden grid lg:grid-cols-5 gap-6 items-center">
+                    <div class="lg:col-span-3 bg-slate-950 border border-slate-700 rounded-2xl p-5 space-y-4 text-xs">
+                        <div class="flex items-center justify-between">
+                            <span class="font-prompt font-bold text-emerald-400">📅 แผนงานก่อสร้าง (Gantt) & เทียบต้นทุนจริง</span>
+                            <span class="text-slate-400 font-mono">ระยะเวลา 120 วัน</span>
+                        </div>
+                        <div class="space-y-2.5 font-prompt">
+                            <div>
+                                <div class="flex justify-between text-[11px] mb-1"><span>งวด 1: ตอกเสาเข็ม & ฐานราก</span><span class="text-emerald-400">เสร็จ 100%</span></div>
+                                <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-emerald-500 rounded-full" style="width: 28%"></div></div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-[11px] mb-1"><span>งวด 2: โครงสร้าง คสล. & หลังคา</span><span class="text-amber-400">กำลังดำเนินการ</span></div>
+                                <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-amber-500 rounded-full ml-[22%]" style="width: 35%"></div></div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-[11px] mb-1"><span>งวด 3-4: ก่อฉาบ ระบบไฟ-ประปา ทาสี</span><span class="text-sky-400">รอดำเนินการ</span></div>
+                                <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-sky-500 rounded-full ml-[52%]" style="width: 38%"></div></div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2 pt-3 border-t border-slate-800 text-center">
+                            <div class="bg-slate-900 rounded-xl p-2.5 border border-slate-800">
+                                <div class="text-[10px] text-slate-400">งบตาม BOQ</div>
+                                <div class="font-prompt font-bold text-white text-sm">฿3,250,000</div>
+                            </div>
+                            <div class="bg-slate-900 rounded-xl p-2.5 border border-slate-800">
+                                <div class="text-[10px] text-slate-400">จ่ายจริงสะสม + สลิป</div>
+                                <div class="font-prompt font-bold text-amber-400 text-sm">฿1,420,000</div>
+                            </div>
+                            <div class="bg-emerald-950/50 rounded-xl p-2.5 border border-emerald-500/30">
+                                <div class="text-[10px] text-emerald-300">กำไรคงเหลือจริง</div>
+                                <div class="font-prompt font-bold text-emerald-400 text-sm">+฿685,000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2 space-y-4">
+                        <h4 class="font-prompt font-bold text-xl text-emerald-400">คุมเวลา คุมของเข้าไซต์ คุมเงินไม่ให้รั่วไหล</h4>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            รู้ทันทีว่างานไหนช้ากว่ากำหนด สั่งของไปกี่รอบแล้ว และเงินที่จ่ายจริง (พร้อมรูปสลิปโอน) ยังอยู่ในงบ BOQ หรือเริ่มบานปลาย
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-300">
+                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> แผนงาน Gantt Chart + ใบสั่งซื้อ Jobsite PO (Pro & VIP)</li>
+                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> ระบบคุมต้นทุนจริง & แนบสลิปเทียบงบแบบเรียลไทม์ (VIP)</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
@@ -599,6 +853,39 @@
                         </div>
 
                         <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label class="font-prompt text-sm font-semibold text-slate-200">🗺️ ภูมิภาคหน้างาน (ปรับฐานราคาวัสดุ-ค่าแรง)</label>
+                                <span id="regionFactorDisplay" class="font-prompt text-sky-400 font-bold text-xs">กทม./ปริมณฑล (1.00x)</span>
+                            </div>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button type="button" onclick="setDemoRegion('bkk')" id="btnRegionBkk"
+                                        class="py-2 px-2 rounded-xl border-2 border-sky-400 bg-sky-500/20 text-[11px] font-prompt text-sky-200 font-bold transition text-center">
+                                    กทม./ปริมณฑล<br><span class="text-[10px] opacity-80">1.00x</span>
+                                </button>
+                                <button type="button" onclick="setDemoRegion('central')" id="btnRegionCentral"
+                                        class="py-2 px-2 rounded-xl border border-slate-600 bg-slate-700/60 text-[11px] font-prompt text-slate-300 hover:border-sky-400 transition text-center">
+                                    กลาง/ตะวันออก<br><span class="text-[10px] text-slate-400">0.98x</span>
+                                </button>
+                                <button type="button" onclick="setDemoRegion('north')" id="btnRegionNorth"
+                                        class="py-2 px-2 rounded-xl border border-slate-600 bg-slate-700/60 text-[11px] font-prompt text-slate-300 hover:border-sky-400 transition text-center">
+                                    ภาคเหนือ<br><span class="text-[10px] text-slate-400">0.95x</span>
+                                </button>
+                                <button type="button" onclick="setDemoRegion('isan')" id="btnRegionIsan"
+                                        class="py-2 px-2 rounded-xl border border-slate-600 bg-slate-700/60 text-[11px] font-prompt text-slate-300 hover:border-sky-400 transition text-center">
+                                    ภาคอีสาน<br><span class="text-[10px] text-slate-400">0.94x</span>
+                                </button>
+                                <button type="button" onclick="setDemoRegion('south')" id="btnRegionSouth"
+                                        class="py-2 px-2 rounded-xl border border-slate-600 bg-slate-700/60 text-[11px] font-prompt text-slate-300 hover:border-sky-400 transition text-center">
+                                    ภาคใต้<br><span class="text-[10px] text-slate-400">1.05x</span>
+                                </button>
+                                <button type="button" onclick="setDemoRegion('island')" id="btnRegionIsland"
+                                        class="py-2 px-2 rounded-xl border border-slate-600 bg-slate-700/60 text-[11px] font-prompt text-slate-300 hover:border-sky-400 transition text-center">
+                                    เกาะ/พิเศษ<br><span class="text-[10px] text-slate-400">1.18x</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div>
                             <label class="font-prompt text-sm font-semibold text-slate-200 block mb-2">เกรดสเปกวัสดุก่อสร้าง</label>
                             <div class="grid grid-cols-3 gap-2">
                                 <button type="button" onclick="setGrade('economy')" id="btnGradeEconomy" 
@@ -630,10 +917,10 @@
                     <!-- Output Summary -->
                     <div class="bg-slate-900/90 rounded-xl p-5 sm:p-6 border border-slate-700/80 space-y-4">
                         <div class="text-center pb-4 border-b border-slate-800">
-                            <span class="text-xs text-slate-400 font-prompt">ประมาณการราคาค่าก่อสร้างรวม</span>
-                            <div id="demoTotalCost" class="text-3xl sm:text-4xl font-extrabold font-prompt text-amber-400 mt-1">฿2,325,000</div>
+                            <span class="text-xs text-slate-400 font-prompt">ประมาณการราคาค่าก่อสร้างรวม (<span id="demoRegionName" class="text-sky-400">กทม./ปริมณฑล</span>)</span>
+                            <div id="demoTotalCost" class="text-3xl sm:text-4xl font-extrabold font-prompt text-amber-400 mt-1">฿2,743,500</div>
                             <div class="text-xs text-emerald-400 font-prompt mt-1">
-                                กำไรคาดการณ์โดยประมาณ: <span id="demoProfitAmount" class="font-bold">฿418,500</span>
+                                กำไรคาดการณ์: <span id="demoProfitAmount" class="font-bold">฿418,500</span> • เฉลี่ย <span id="demoPerSqm" class="text-slate-300 font-semibold">฿18,290/ตร.ม.</span>
                             </div>
                         </div>
 
@@ -667,10 +954,14 @@
                             </div>
                         </div>
 
-                        <div class="pt-2">
+                        <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <button type="button" onclick="scrollToPricing()"
+                               class="w-full inline-flex items-center justify-center gap-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-prompt font-extrabold text-xs sm:text-sm py-3 px-3 rounded-xl transition duration-300 shadow-md">
+                                <span>⚡ ดูราคา & สั่งซื้อ (เริ่ม ฿890)</span>
+                            </button>
                             <a href="https://kanpisek111-kpn.github.io/construction-boq-app/" target="_blank" rel="noopener noreferrer" 
-                               class="w-full inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-prompt font-bold text-sm py-3 px-4 rounded-xl transition duration-300 shadow-md">
-                                <span>เข้าใช้ระบบจริงเพื่อถอดแบบละเอียด &rarr;</span>
+                               class="w-full inline-flex items-center justify-center gap-1.5 bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-prompt font-semibold text-xs sm:text-sm py-3 px-3 rounded-xl transition duration-300">
+                                <span>ทดลองถอดแบบเดโม่ &rarr;</span>
                             </a>
                         </div>
                     </div>
@@ -680,7 +971,7 @@
     </section>
 
     <!-- WHO IS THIS FOR SECTION -->
-    <section class="py-20 bg-slate-50">
+    <section id="benefits" class="py-20 bg-slate-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <span class="text-xs sm:text-sm font-bold font-prompt text-blue-600 uppercase tracking-wider bg-blue-100 px-3 py-1 rounded-full">ออกแบบเพื่อคนในวงการก่อสร้าง</span>
@@ -1034,7 +1325,7 @@
                             </li>
                             <li class="flex items-center gap-2 text-indigo-300">
                                 <svg class="w-5 h-5 text-indigo-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
-                                <span>รองรับสมาชิกหลายคนในทีม + Priority Support ส่วนตัว</span>
+                                <span>Priority VIP Support ส่วนตัว + รีเซ็ตเครื่องด่วน (สั่งคีย์เพิ่มให้ทีมรับราคาพิเศษ)</span>
                             </li>
                         </ul>
                     </div>
@@ -1047,11 +1338,135 @@
                 </div>
             </div>
 
+            <!-- FEATURE COMPARISON MATRIX TABLE -->
+            <div class="mt-16 max-w-6xl mx-auto bg-slate-800/70 rounded-2xl border border-slate-700/80 overflow-hidden shadow-2xl">
+                <div class="px-6 py-5 border-b border-slate-700/80 text-center">
+                    <h3 class="font-prompt font-bold text-lg sm:text-xl text-white">📊 ตารางเปรียบเทียบสิทธิ์ทั้ง 3 แพ็กเกจแบบละเอียด</h3>
+                    <p class="text-xs text-slate-400 mt-1">ดูความแตกต่างชัดๆ เพื่อเลือกแพ็กเกจที่คุ้มค่ากับงานของคุณมากที่สุด</p>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs sm:text-sm font-sarabun">
+                        <thead class="bg-slate-900/90 font-prompt text-xs">
+                            <tr class="border-b border-slate-700">
+                                <th class="py-3.5 px-4 sm:px-6 text-slate-300">ฟังก์ชันการทำงาน</th>
+                                <th class="py-3.5 px-3 text-center text-emerald-400 w-28 sm:w-36">Starter<br><span class="text-[11px] text-white">฿890</span></th>
+                                <th class="py-3.5 px-3 text-center text-amber-400 bg-amber-500/10 w-32 sm:w-40">⭐ Pro Contractor<br><span class="text-[11px] text-white">฿1,490</span></th>
+                                <th class="py-3.5 px-3 text-center text-indigo-300 w-32 sm:w-40">💎 VIP Corporate<br><span class="text-[11px] text-white">฿2,990</span></th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-700/60 text-slate-200">
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6">ตาราง BOQ 10 หมวด + เครื่องคิดเลขย่อย 12 หมวด + Auto-Scale</td>
+                                <td class="py-3 px-3 text-center text-emerald-400 font-bold">✓</td>
+                                <td class="py-3 px-3 text-center text-amber-400 font-bold bg-amber-500/5">✓</td>
+                                <td class="py-3 px-3 text-center text-indigo-400 font-bold">✓</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6">ปรับฐานราคา 6 ภูมิภาคของไทย + คลังราคา 43 รายการ (Master Rates)</td>
+                                <td class="py-3 px-3 text-center text-emerald-400 font-bold">✓</td>
+                                <td class="py-3 px-3 text-center text-amber-400 font-bold bg-amber-500/5">✓ แยกอิสระรายโครงการ</td>
+                                <td class="py-3 px-3 text-center text-indigo-400 font-bold">✓ แยกอิสระรายโครงการ</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6">โหมดกลางแจ้งสู้แดด (High-Contrast Daylight Mode)</td>
+                                <td class="py-3 px-3 text-center text-emerald-400 font-bold">✓</td>
+                                <td class="py-3 px-3 text-center text-amber-400 font-bold bg-amber-500/5">✓</td>
+                                <td class="py-3 px-3 text-center text-indigo-400 font-bold">✓</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6">พิมพ์ใบเสนอราคา PDF + Export Excel (.xlsx) / CSV + แบ่งงวดงาน</td>
+                                <td class="py-3 px-3 text-center text-emerald-400 font-bold">✓</td>
+                                <td class="py-3 px-3 text-center text-amber-400 font-bold bg-amber-500/5">✓</td>
+                                <td class="py-3 px-3 text-center text-indigo-400 font-bold">✓</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6 font-semibold text-white">จำนวนโครงการที่สร้างและบันทึกได้ (Multi-Projects)</td>
+                                <td class="py-3 px-3 text-center text-slate-400">1 โครงการ</td>
+                                <td class="py-3 px-3 text-center text-amber-300 font-bold bg-amber-500/5">ไม่จำกัด</td>
+                                <td class="py-3 px-3 text-center text-indigo-300 font-bold">ไม่จำกัด</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6">ระบบสั่งซื้อวัสดุหน้างาน (Jobsite PO) + แผนงาน Gantt Schedule</td>
+                                <td class="py-3 px-3 text-center text-slate-600">✕</td>
+                                <td class="py-3 px-3 text-center text-amber-400 font-bold bg-amber-500/5">✓</td>
+                                <td class="py-3 px-3 text-center text-indigo-400 font-bold">✓</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6">สำรองข้ามเครื่อง 1 คลิก (.boqbackup.json) + White-label โลโก้บริษัท</td>
+                                <td class="py-3 px-3 text-center text-slate-600">✕</td>
+                                <td class="py-3 px-3 text-center text-amber-400 font-bold bg-amber-500/5">✓</td>
+                                <td class="py-3 px-3 text-center text-indigo-400 font-bold">✓</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6">🎁 ฟรี 4 โบนัสสัญญาจ้างเหมา + ตารางราคากลาง + คู่มือ (มูลค่า 4,500.-)</td>
+                                <td class="py-3 px-3 text-center text-slate-600">✕</td>
+                                <td class="py-3 px-3 text-center text-amber-400 font-bold bg-amber-500/5">✓ ฟรี</td>
+                                <td class="py-3 px-3 text-center text-indigo-400 font-bold">✓ ฟรี</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6 font-semibold text-indigo-200">📸 AI สแกนแบบแปลนบ้าน (Gemini AI Takeoff)</td>
+                                <td class="py-3 px-3 text-center text-slate-600">✕</td>
+                                <td class="py-3 px-3 text-center text-slate-600 bg-amber-500/5">✕</td>
+                                <td class="py-3 px-3 text-center text-indigo-300 font-bold">✓ ปลดล็อก 100%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6 font-semibold text-indigo-200">🤖 AI ตรวจจับความผิดพลาด BOQ ตามมาตรฐาน วสท.</td>
+                                <td class="py-3 px-3 text-center text-slate-600">✕</td>
+                                <td class="py-3 px-3 text-center text-slate-600 bg-amber-500/5">✕</td>
+                                <td class="py-3 px-3 text-center text-indigo-300 font-bold">✓ ปลดล็อก 100%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6 font-semibold text-indigo-200">📊 ระบบคุมต้นทุนจริง & แนบสลิปค่าใช้จ่ายหน้างาน (Actual Cost)</td>
+                                <td class="py-3 px-3 text-center text-slate-600">✕</td>
+                                <td class="py-3 px-3 text-center text-slate-600 bg-amber-500/5">✕</td>
+                                <td class="py-3 px-3 text-center text-indigo-300 font-bold">✓ ปลดล็อก 100%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 sm:px-6">สิทธิ์อุปกรณ์ต่อ 1 License Key (จ่ายครั้งเดียว ไม่มีรายเดือน)</td>
+                                <td class="py-3 px-3 text-center text-slate-300 text-xs">1 คอม + 1 มือถือ</td>
+                                <td class="py-3 px-3 text-center text-amber-200 font-semibold bg-amber-500/5 text-xs">1 คอม + 1 มือถือ</td>
+                                <td class="py-3 px-3 text-center text-indigo-200 font-semibold text-xs">1 คอม + 1 มือถือ<br><span class="text-[10px] text-indigo-300">+ Priority Support</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 3 SIMPLE STEPS TO ORDER & ACTIVATE -->
+            <div class="mt-14 max-w-5xl mx-auto">
+                <div class="text-center mb-8">
+                    <h3 class="font-prompt font-bold text-xl sm:text-2xl text-white">⚡ สั่งซื้อและเปิดใช้งานง่ายๆ ใน 3 ขั้นตอน (รับรหัสภายใน 3-5 นาที)</h3>
+                </div>
+                <div class="grid md:grid-cols-3 gap-5">
+                    <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5 flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 font-prompt font-black text-lg flex items-center justify-center shrink-0">1</div>
+                        <div>
+                            <div class="font-prompt font-bold text-white text-sm">เลือกแพ็กเกจ & โอนชำระครั้งเดียว</div>
+                            <p class="text-xs text-slate-400 mt-1 leading-relaxed">โอนผ่านบัญชี SCB <strong class="text-amber-300">745-250-0852</strong> (ชื่อบัญชี กาญจน์ภิเษก เท่านั้น) จ่ายครั้งเดียวจบ ไม่มีรายเดือน</p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5 flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-[#06C755] text-white font-prompt font-black text-lg flex items-center justify-center shrink-0">2</div>
+                        <div>
+                            <div class="font-prompt font-bold text-white text-sm">ส่งสลิปผ่าน LINE @003iwzqt</div>
+                            <p class="text-xs text-slate-400 mt-1 leading-relaxed">กดปุ่มทัก LINE ส่งสลิปพร้อมแจ้งชื่อแพ็กเกจที่เลือก ทีมงานตรวจสอบและออก License Key ส่วนตัวให้ทันที</p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5 flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-sky-500 text-slate-950 font-prompt font-black text-lg flex items-center justify-center shrink-0">3</div>
+                        <div>
+                            <div class="font-prompt font-bold text-white text-sm">กรอกรหัส & ใช้งานได้ทันที</div>
+                            <p class="text-xs text-slate-400 mt-1 leading-relaxed">นำรหัสไปกรอกเข้าโปรแกรม ปลดล็อกใช้งานได้ทันทีทั้งบนคอม 1 เครื่อง และมือถือ/แท็บเล็ต 1 เครื่องครับ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- Money Back Guarantee -->
-            <div class="mt-12 text-center max-w-xl mx-auto flex items-center justify-center gap-3 bg-slate-800/60 p-4 rounded-xl border border-slate-700">
+            <div class="mt-12 text-center max-w-2xl mx-auto flex items-center justify-center gap-3 bg-slate-800/60 p-4 rounded-xl border border-slate-700">
                 <svg class="w-6 h-6 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
                 <div class="text-xs sm:text-sm text-slate-300 font-sarabun text-left">
-                    <strong>รับประกันความพึงพอใจ:</strong> มั่นใจในคุณภาพระบบ ทดลองใช้งานได้ทันที สอบถามการใช้งานได้ตลอด
+                    <strong>ดูแลตลอดการใช้งาน:</strong> สอบถามวิธีใช้งาน เปลี่ยนเครื่องรีเซ็ตสิทธิ์ฟรี หรือปรึกษาปัญหาผ่าน LINE <strong class="text-amber-300">@003iwzqt</strong> ได้ทุกวันครับ
                 </div>
             </div>
         </div>
@@ -1096,11 +1511,11 @@
                 <!-- FAQ Item 3 -->
                 <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
                     <button class="w-full px-6 py-4 text-left font-prompt font-semibold text-slate-900 flex justify-between items-center gap-4 hover:bg-slate-50 transition" onclick="toggleFaq(3)">
-                        <span>3. สามารถปรับเปลี่ยนราคาวัสดุและค่าแรงตามพื้นที่ของตัวเองได้ไหม?</span>
+                        <span>3. สามารถปรับเปลี่ยนราคาวัสดุและค่าแรงตามพื้นที่/จังหวัดของตัวเองได้ไหม?</span>
                         <svg id="faqIcon-3" class="w-5 h-5 text-slate-500 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
                     </button>
                     <div id="faqContent-3" class="px-6 pb-4 text-slate-600 text-sm font-sarabun leading-relaxed hidden">
-                        สามารถแก้ไขได้อย่างอิสระครับ ทั้งราคาค่าวัสดุต่อหน่วย ค่าแรงช่างในแต่ละพื้นที่ รวมไปถึงการกำหนด % กำไรและค่าดำเนินงาน (Overhead) เพื่อให้ได้ตัวเลขที่ตรงกับต้นทุนจริงของคุณมากที่สุด
+                        ได้ 100% ครับ นอกจากจะแก้ราคาต่อหน่วยของทุกรายการได้อย่างอิสระแล้ว ระบบยังมีตัวปรับฐานราคาวัสดุ-ค่าแรงอัตโนมัติตาม <strong>6 ภูมิภาคของไทย</strong> (กทม./กลาง-ตะวันออก/เหนือ/อีสาน/ใต้/เกาะ-พื้นที่พิเศษ) พร้อมคลังราคาส่วนตัว 43 รายการมาตรฐาน (Master Rates) และตั้ง % กำไร/Overhead ได้ตามต้นทุนจริงของคุณครับ
                     </div>
                 </div>
 
@@ -1112,6 +1527,17 @@
                     </button>
                     <div id="faqContent-4" class="px-6 pb-4 text-slate-600 text-sm font-sarabun leading-relaxed hidden">
                         ระบบจะช่วยคำนวณสัดส่วน % ค่างวดให้สอดคล้องกับต้นทุนวัสดุและค่าแรงในแต่ละเฟสของงานจริง ทำให้ผู้รับเหมามีกระแสเงินสดหมุนเวียนเพียงพอในการสั่งของและจ่ายค่าช่างในแต่ละงวด ไม่เกิดปัญหาเงินขาดมืองวดกลางทาง
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="w-full px-6 py-4 text-left font-prompt font-semibold text-slate-900 flex justify-between items-center gap-4 hover:bg-slate-50 transition" onclick="toggleFaq(5)">
+                        <span>5. ไม่ค่อยเก่งคอมพิวเตอร์ จะใช้เป็นไหม?</span>
+                        <svg id="faqIcon-5" class="w-5 h-5 text-slate-500 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div id="faqContent-5" class="px-6 pb-4 text-slate-600 text-sm font-sarabun leading-relaxed hidden">
+                        ใช้เป็นแน่นอนครับ ตัวระบบถูกสร้างขึ้นมาเพื่อแก้ปัญหาความยุ่งยากของ Excel เพียงแค่เลือกหมวดหมู่งาน กรอกขนาดพื้นที่ หรือปริมาณ ระบบจะทำการคำนวณและสรุปยอดให้อัตโนมัติทั้งหมด มีเมนูภาษาไทยชัดเจน พร้อมทีมงานคอยช่วยตอบทาง LINE @003iwzqt ครับ
                     </div>
                 </div>
 
@@ -1131,26 +1557,12 @@
                 <!-- FAQ Item 7: Device Limits -->
                 <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
                     <button class="w-full px-6 py-4 text-left font-prompt font-semibold text-slate-900 flex justify-between items-center gap-4 hover:bg-slate-50 transition" onclick="toggleFaq(7)">
-                        <span class="flex items-center gap-2">
-                            <span class="text-amber-500 font-bold">7.</span>
-                            <span>1 รหัสสิทธิ์ (License Key) สามารถใช้งานได้กี่เครื่อง?</span>
-                        </span>
+                        <span>7. 1 รหัสสิทธิ์ (License Key) สามารถใช้งานได้กี่เครื่อง?</span>
                         <svg id="faqIcon-7" class="w-5 h-5 text-slate-500 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
                     </button>
                     <div id="faqContent-7" class="px-6 pb-4 text-slate-600 text-sm font-sarabun leading-relaxed hidden">
                         <strong>1 License Key ใช้งานได้ 1 คอมพิวเตอร์ + 1 มือถือ/แท็บเล็ต (จ่ายครั้งเดียว ไม่มีรายเดือน หากเปลี่ยนเครื่องแจ้งแอดมินรีเซ็ตสิทธิ์ฟรีทาง LINE @003iwzqt)</strong><br><br>
                         ระบบออกแบบมาเพื่อตอบโจทย์ช่างและผู้รับเหมาโดยเฉพาะ สามารถเปิดทำงานคำนวณราคาบนเครื่องคอมพิวเตอร์/โน้ตบุ๊กที่ออฟฟิศ 1 เครื่อง และนำไปเปิดตรวจเช็กงวดงานหรือตัดยอดของหน้าไซต์งานบนโทรศัพท์มือถือหรือแท็บเล็ตได้อีก 1 เครื่องพร้อมกัน โดยไม่มีค่าใช้จ่ายรายเดือนหรือรายปีใดๆ เพิ่มเติมครับ (กรณีลูกค้าซื้อคอมพิวเตอร์เครื่องใหม่ หรือเปลี่ยนโทรศัพท์มือถือ สามารถทักแจ้งแอดมินเพื่อรีเซ็ตสิทธิ์อุปกรณ์เดิมให้ฟรีได้ทันทีครับ)
-                    </div>
-                </div>
-
-                <!-- FAQ Item 5 -->
-                <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
-                    <button class="w-full px-6 py-4 text-left font-prompt font-semibold text-slate-900 flex justify-between items-center gap-4 hover:bg-slate-50 transition" onclick="toggleFaq(5)">
-                        <span>5. ไม่ค่อยเก่งคอมพิวเตอร์ จะใช้เป็นไหม?</span>
-                        <svg id="faqIcon-5" class="w-5 h-5 text-slate-500 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                    </button>
-                    <div id="faqContent-5" class="px-6 pb-4 text-slate-600 text-sm font-sarabun leading-relaxed hidden">
-                        ใช้เป็นแน่นอนครับ ตัวระบบถูกสร้างขึ้นมาเพื่อแก้ปัญหาความยุ่งยากของ Excel เพียงแค่เลือกหมวดหมู่งาน กรอกขนาดพื้นที่ หรือปริมาณ ระบบจะทำการคำนวณและสรุปยอดให้อัตโนมัติทั้งหมด มีขั้นตอนแนะนำชัดเจนเป็นภาษาไทย
                     </div>
                 </div>
             </div>
@@ -1199,7 +1611,7 @@
     </section>
 
     <!-- FOOTER -->
-    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800 text-xs sm:text-sm">
+    <footer class="bg-slate-950 text-slate-400 pt-12 pb-28 sm:pb-24 border-t border-slate-800 text-xs sm:text-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid md:grid-cols-4 gap-8 mb-10">
                 <div class="md:col-span-2 space-y-3">
@@ -1250,8 +1662,8 @@
                     © 2026 Construction BOQ & Milestone Platform. สงวนลิขสิทธิ์ทั้งหมด
                 </div>
                 <div class="flex gap-4">
-                    <a href="#" class="hover:text-slate-400">นโยบายความเป็นส่วนตัว</a>
-                    <a href="#" class="hover:text-slate-400">ข้อกำหนดการใช้งาน</a>
+                    <button type="button" onclick="openPolicyModal('privacy')" class="hover:text-amber-400 transition">นโยบายความเป็นส่วนตัว</button>
+                    <button type="button" onclick="openPolicyModal('terms')" class="hover:text-amber-400 transition">ข้อกำหนดการใช้งาน</button>
                 </div>
             </div>
         </div>
@@ -1282,7 +1694,7 @@
     </div>
 
     <!-- LIVE SOCIAL PROOF NOTIFICATION POPUP (Toast) -->
-    <div id="liveProofToast" class="fixed bottom-20 left-4 z-40 bg-slate-900/95 border border-slate-700 text-white p-3.5 rounded-xl shadow-2xl backdrop-blur-md max-w-xs transition-all duration-500 transform translate-y-10 opacity-0 pointer-events-none flex items-center gap-3">
+    <div id="liveProofToast" class="hidden sm:flex fixed bottom-20 left-4 z-40 bg-slate-900/95 border border-slate-700 text-white p-3.5 rounded-xl shadow-2xl backdrop-blur-md max-w-xs transition-all duration-500 transform translate-y-10 opacity-0 pointer-events-none items-center gap-3">
         <div class="w-10 h-10 rounded-full bg-amber-500/20 border border-amber-400/30 flex items-center justify-center shrink-0 text-amber-400 font-bold font-prompt text-xs">
             ✓
         </div>
@@ -1304,34 +1716,35 @@
     </a>
 
     <!-- DIRECT CHECKOUT / ORDER MODAL -->
-    <div id="orderModal" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 backdrop-blur-md p-4 overflow-y-auto hidden">
-        <div class="relative w-full max-w-lg bg-slate-900 border border-amber-500/50 rounded-2xl p-6 sm:p-8 text-slate-100 shadow-2xl">
-            <button onclick="closeOrderModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white p-1 rounded-lg hover:bg-slate-800 transition">
+    <div id="orderModal" onclick="if(event.target === this) closeOrderModal()" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 backdrop-blur-md p-4 overflow-y-auto hidden">
+        <div class="relative w-full max-w-lg bg-slate-900 border border-amber-500/50 rounded-2xl p-6 sm:p-8 text-slate-100 shadow-2xl my-auto">
+            <button type="button" onclick="closeOrderModal()" aria-label="ปิดหน้าต่าง" class="absolute top-4 right-4 text-slate-400 hover:text-white p-1.5 rounded-lg hover:bg-slate-800 transition">
                 ✕
             </button>
 
-            <div class="text-center mb-6">
+            <div class="text-center mb-5">
                 <span class="px-3 py-1 rounded-full text-xs font-prompt font-bold bg-amber-500/20 text-amber-300 border border-amber-400/30">
                     ขั้นตอนการสั่งซื้อสิทธิ์การใช้งาน
                 </span>
                 <h3 class="text-xl sm:text-2xl font-bold font-prompt text-white mt-2" id="orderModalTitle">
-                    สั่งซื้อแพ็กเกจ Pro ตลอดชีพ
+                    สั่งซื้อแพ็กเกจ Pro Contractor ตลอดชีพ (ยอดนิยม)
                 </h3>
                 <div class="flex items-baseline justify-center gap-2 mt-2">
-                    <span class="text-3xl sm:text-4xl font-extrabold font-prompt text-amber-400" id="orderModalPrice">฿1,290</span>
-                    <span class="text-xs text-slate-400 font-prompt">จ่ายครั้งเดียวใช้ได้ตลอดชีพ</span>
+                    <span class="text-3xl sm:text-4xl font-extrabold font-prompt text-amber-400" id="orderModalPrice">฿1,490</span>
+                    <span class="text-xs text-slate-400 font-prompt">จ่ายครั้งเดียวใช้ได้ตลอดชีพ (1 คอม + 1 มือถือ)</span>
                 </div>
             </div>
 
-            <!-- Free Bonuses Reminder in Modal -->
-            <div class="bg-amber-500/10 border border-amber-500/30 rounded-xl p-3.5 mb-6 text-xs font-sarabun text-amber-200 space-y-1">
-                <div class="font-prompt font-bold text-amber-300 flex items-center gap-1">
+            <!-- Dynamic Package Entitlements Box -->
+            <div class="bg-amber-500/10 border border-amber-500/30 rounded-xl p-3.5 mb-5 text-xs font-sarabun text-amber-100 space-y-1">
+                <div class="font-prompt font-bold text-amber-300 flex items-center gap-1" id="orderModalBenefitsTitle">
                     <span>🎁 สิ่งที่คุณจะได้รับทันที:</span>
                 </div>
-                <div>• รหัส License Key ปลดล็อกระบบเต็มรูปแบบ</div>
-                <div>• เทมเพลตสัญญาจ้างเหมาก่อสร้างมาตรฐาน (มูลค่า 1,500.-)</div>
-                <div>• บัญชีราคากลางวัสดุและค่าแรงมาตรฐาน 2026 (มูลค่า 990.-)</div>
-                <div>• วิดีโอสอนเทคนิคทำ BOQ ไม่ให้ขาดทุน & สิทธิ์อัปเดตฟรีตลอดชีพ</div>
+                <div id="orderModalBenefitsList" class="space-y-1 text-slate-200">
+                    <div>• รหัส License Key แพ็กเกจ Pro ตลอดชีพ (1 คอมพิวเตอร์ + 1 มือถือ/แท็บเล็ต)</div>
+                    <div>• สร้างโครงการไม่จำกัด + แยกภูมิภาคอิสระ + Jobsite PO + Gantt + White-label</div>
+                    <div>• ฟรี 4 โบนัส: สัญญาจ้างเหมา + ตารางราคากลาง 2026 + คู่มือ + กลุ่ม VIP (มูลค่า 4,500.-)</div>
+                </div>
             </div>
 
             <!-- Payment Steps -->
@@ -1343,19 +1756,19 @@
 
                 <div class="bg-gradient-to-br from-[#4e2a84] via-[#3d1a6b] to-[#250d44] p-4 rounded-xl border border-purple-400/40 shadow-inner space-y-2 text-xs font-sarabun text-white">
                     <div class="flex justify-between items-center">
-                        <span class="text-slate-400">ช่องทางโอนเงิน:</span>
-                        <span class="font-prompt font-semibold text-purple-400 flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-purple-500 inline-block"></span> ธนาคารไทยพาณิชย์ (SCB)</span>
+                        <span class="text-slate-300">ช่องทางโอนเงิน:</span>
+                        <span class="font-prompt font-semibold text-purple-200 flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-purple-400 inline-block"></span> ธนาคารไทยพาณิชย์ (SCB)</span>
                     </div>
                     <div class="flex justify-between items-center">
-                        <span class="text-slate-400">เลขที่บัญชี:</span>
+                        <span class="text-slate-300">เลขที่บัญชี:</span>
                         <div class="flex items-center gap-2">
                             <span class="font-mono font-bold text-amber-400 text-base" id="bankAccountNum">745-250-0852</span>
-                            <button onclick="copyBankNumber()" class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 hover:text-white border border-slate-600">
-                                คัดลอก
+                            <button type="button" id="copyBankBtn" onclick="copyBankNumber()" class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-900/90 text-amber-300 hover:bg-slate-800 border border-amber-400/40 font-prompt font-semibold transition">
+                                คัดลอกเลขบัญชี
                             </button>
                         </div>
                     </div>
-                    <div class="flex justify-between items-center text-[11px] text-slate-400">
+                    <div class="flex justify-between items-center text-[11px] text-slate-300">
                         <span>ชื่อบัญชี:</span>
                         <span class="text-white font-bold">กาญจน์ภิเษก (เท่านั้น)</span>
                     </div>
@@ -1366,11 +1779,17 @@
                     <span>ส่งสลิปโอนเงินเพื่อรับ License Key ทันที:</span>
                 </div>
 
-                <a href="https://line.me/R/ti/p/@003iwzqt" target="_blank" rel="noopener noreferrer"
-                   class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-[#06C755] hover:bg-[#05b34c] text-white font-prompt font-bold text-sm shadow-lg transition transform active:scale-95">
-                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 .04C5.38.04 0 4.67 0 10.37c0 3.26 1.76 6.18 4.54 8.07-.2 1.34-.78 3.51-1.8 4.88 0 0 2.92-.38 5.67-2.31 1.15.34 2.37.52 3.59.52 6.62 0 12-4.63 12-10.33S18.62.04 12 .04z"/></svg>
-                    <span>📲 ส่งสลิปผ่าน LINE: @003iwzqt เพื่อรับ License Key ทันที</span>
-                </a>
+                <div class="space-y-2">
+                    <a id="orderLineBtn" href="https://line.me/R/ti/p/@003iwzqt" target="_blank" rel="noopener noreferrer"
+                       class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-[#06C755] hover:bg-[#05b34c] text-white font-prompt font-bold text-sm shadow-lg transition transform active:scale-95">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 .04C5.38.04 0 4.67 0 10.37c0 3.26 1.76 6.18 4.54 8.07-.2 1.34-.78 3.51-1.8 4.88 0 0 2.92-.38 5.67-2.31 1.15.34 2.37.52 3.59.52 6.62 0 12-4.63 12-10.33S18.62.04 12 .04z"/></svg>
+                        <span id="orderLineBtnText">📲 ส่งสลิปผ่าน LINE: @003iwzqt เพื่อรับ License Key ทันที</span>
+                    </a>
+                    <button type="button" id="copyOrderMsgBtn" onclick="copyOrderMessage()"
+                            class="w-full py-2 px-3 rounded-xl bg-slate-900 hover:bg-slate-750 border border-slate-700 text-slate-300 hover:text-white font-prompt text-[11px] transition">
+                        📋 คัดลอกข้อความแจ้งสั่งซื้อ (เผื่อวางในแชท LINE)
+                    </button>
+                </div>
             </div>
 
             <div class="mt-4 text-center text-[11px] text-slate-400 font-sarabun">
@@ -1379,23 +1798,68 @@
         </div>
     </div>
 
+    <!-- POLICY & TERMS INFO MODAL -->
+    <div id="policyModal" onclick="if(event.target === this) closePolicyModal()" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 backdrop-blur-md p-4 overflow-y-auto hidden">
+        <div class="relative w-full max-w-lg bg-slate-900 border border-slate-700 rounded-2xl p-6 text-slate-200 shadow-2xl my-auto">
+            <button type="button" onclick="closePolicyModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white p-1 rounded-lg hover:bg-slate-800">✕</button>
+            <h3 id="policyModalTitle" class="font-prompt font-bold text-lg text-amber-400 mb-3"></h3>
+            <div id="policyModalBody" class="text-xs sm:text-sm font-sarabun text-slate-300 space-y-2.5 leading-relaxed"></div>
+            <div class="mt-5 text-right">
+                <button type="button" onclick="closePolicyModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-prompt text-xs font-semibold">ปิดหน้าต่าง</button>
+            </div>
+        </div>
+    </div>
+
     <!-- JAVASCRIPT LOGIC -->
     <script>
-        // Order Modal Functions
+        let currentOrderTierName = 'Pro Contractor (฿1,490)';
+
+        // Order Modal Functions (Dynamic per selected tier)
         function openOrderModal(tier, price) {
             const modal = document.getElementById('orderModal');
             const titleEl = document.getElementById('orderModalTitle');
             const priceEl = document.getElementById('orderModalPrice');
+            const benefitsTitleEl = document.getElementById('orderModalBenefitsTitle');
+            const benefitsListEl = document.getElementById('orderModalBenefitsList');
+            const lineBtnTextEl = document.getElementById('orderLineBtnText');
+
             if (modal) {
                 if (tier === 'vip' || tier === 'enterprise') {
                     titleEl.innerText = 'สั่งซื้อแพ็กเกจ VIP Corporate ตลอดชีพ (ปลดล็อก 100%)';
                     priceEl.innerText = price || '฿2,990';
+                    currentOrderTierName = 'VIP Corporate (฿2,990)';
+                    benefitsTitleEl.innerHTML = '<span>👑 สิ่งที่คุณจะได้รับทันที (แพ็กเกจ VIP 100%):</span>';
+                    benefitsListEl.innerHTML = [
+                        '<div>• รหัส License Key แพ็กเกจ VIP ตลอดชีพ (1 คอมพิวเตอร์ + 1 มือถือ/แท็บเล็ต)</div>',
+                        '<div>• ปลดล็อก AI สแกนแบบแปลนบ้าน + AI ตรวจจับความผิดพลาด BOQ (วสท.)</div>',
+                        '<div>• ระบบคุมต้นทุนจริง & แนบสลิปหน้างาน + โครงการไม่จำกัด + Jobsite PO + Gantt</div>',
+                        '<div>• ฟรี 4 โบนัสสัญญาจ้างเหมา & ราคากลาง 2026 + Priority VIP Support ส่วนตัว</div>'
+                    ].join('');
+                    lineBtnTextEl.innerText = '📲 ส่งสลิปแพ็กเกจ VIP (฿2,990) ทาง LINE: @003iwzqt';
                 } else if (tier === 'starter') {
                     titleEl.innerText = 'สั่งซื้อแพ็กเกจ Starter ตลอดชีพ';
                     priceEl.innerText = price || '฿890';
+                    currentOrderTierName = 'Starter (฿890)';
+                    benefitsTitleEl.innerHTML = '<span>🟢 สิ่งที่คุณจะได้รับทันที (แพ็กเกจ Starter):</span>';
+                    benefitsListEl.innerHTML = [
+                        '<div>• รหัส License Key แพ็กเกจ Starter ตลอดชีพ (1 คอมพิวเตอร์ + 1 มือถือ/แท็บเล็ต)</div>',
+                        '<div>• ตาราง BOQ 10 หมวด + เครื่องคิดเลขย่อย 12 หมวด + Auto-Scale (1 โครงการหลัก)</div>',
+                        '<div>• ปรับฐานราคา 6 ภูมิภาคไทย + คลังราคา 43 รายการ (Master Rates) + โหมดสู้แดด</div>',
+                        '<div>• พิมพ์ใบเสนอราคา PDF + Export Excel (.xlsx) / CSV + แบ่งงวดงาน 3-6 งวด</div>'
+                    ].join('');
+                    lineBtnTextEl.innerText = '📲 ส่งสลิปแพ็กเกจ Starter (฿890) ทาง LINE: @003iwzqt';
                 } else {
                     titleEl.innerText = 'สั่งซื้อแพ็กเกจ Pro Contractor ตลอดชีพ (ยอดนิยม)';
                     priceEl.innerText = price || '฿1,490';
+                    currentOrderTierName = 'Pro Contractor (฿1,490)';
+                    benefitsTitleEl.innerHTML = '<span>🎁 สิ่งที่คุณจะได้รับทันที (แพ็กเกจ Pro + ฟรี 4 โบนัส):</span>';
+                    benefitsListEl.innerHTML = [
+                        '<div>• รหัส License Key แพ็กเกจ Pro ตลอดชีพ (1 คอมพิวเตอร์ + 1 มือถือ/แท็บเล็ต)</div>',
+                        '<div>• สร้างโครงการไม่จำกัด + แยกภูมิภาคอิสระรายโครงการ + Jobsite PO + Gantt Schedule</div>',
+                        '<div>• สำรองข้ามเครื่อง 1 คลิก (.boqbackup.json) + White-label ใส่โลโก้บริษัทตัวเอง</div>',
+                        '<div>• ฟรี 4 โบนัส: สัญญาจ้างเหมา + ตารางราคากลาง 2026 + คู่มือ + กลุ่ม VIP (มูลค่า 4,500.-)</div>'
+                    ].join('');
+                    lineBtnTextEl.innerText = '📲 ส่งสลิปแพ็กเกจ Pro (฿1,490) ทาง LINE: @003iwzqt';
                 }
                 modal.classList.remove('hidden');
             }
@@ -1406,10 +1870,83 @@
             if (modal) modal.classList.add('hidden');
         }
 
+        // Copy clean digits (7452500852) for direct paste in Thai banking apps, with smooth inline UI feedback
         function copyBankNumber() {
-            const num = document.getElementById('bankAccountNum').innerText;
-            navigator.clipboard.writeText(num);
-            alert('คัดลอกเลขบัญชี SCB 7452500852 (กาญจน์ภิเษก) เรียบร้อยแล้ว');
+            const cleanNum = '7452500852';
+            const btn = document.getElementById('copyBankBtn');
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(cleanNum).catch(() => {});
+            }
+            if (btn) {
+                btn.innerText = '✓ คัดลอกแล้ว (7452500852)';
+                btn.className = 'text-[11px] px-2.5 py-1 rounded-lg bg-emerald-600 text-white border border-emerald-400 font-prompt font-bold transition';
+                setTimeout(() => {
+                    btn.innerText = 'คัดลอกเลขบัญชี';
+                    btn.className = 'text-[11px] px-2.5 py-1 rounded-lg bg-slate-900/90 text-amber-300 hover:bg-slate-800 border border-amber-400/40 font-prompt font-semibold transition';
+                }, 2500);
+            }
+        }
+
+        function copyOrderMessage() {
+            const msg = `สวัสดีครับ สนใจสั่งซื้อโปรแกรม Smart Construction BOQ แพ็กเกจ ${currentOrderTierName} ครับ (ขอส่งสลิปเพื่อรับ License Key)`;
+            const btn = document.getElementById('copyOrderMsgBtn');
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(msg).catch(() => {});
+            }
+            if (btn) {
+                btn.innerText = '✓ คัดลอกข้อความแจ้งสั่งซื้อแล้ว กดปุ่ม LINE เพื่อส่งได้เลย!';
+                btn.classList.add('text-emerald-300', 'border-emerald-500/50');
+                setTimeout(() => {
+                    btn.innerText = '📋 คัดลอกข้อความแจ้งสั่งซื้อ (เผื่อวางในแชท LINE)';
+                    btn.classList.remove('text-emerald-300', 'border-emerald-500/50');
+                }, 2800);
+            }
+        }
+
+        // Policy & Terms Modal
+        function openPolicyModal(type) {
+            const modal = document.getElementById('policyModal');
+            const title = document.getElementById('policyModalTitle');
+            const body = document.getElementById('policyModalBody');
+            if (!modal) return;
+            if (type === 'privacy') {
+                title.innerText = 'นโยบายความเป็นส่วนตัว (Privacy Policy)';
+                body.innerHTML = '<p>• ข้อมูลโครงการ ตาราง BOQ ใบเสนอราคา และคลังราคาส่วนตัวของคุณจะถูกจัดเก็บไว้ในอุปกรณ์ของคุณเอง (Local Storage) เพื่อความปลอดภัยและความเป็นส่วนตัวสูงสุดของข้อมูลธุรกิจ</p><p>• ระบบจะส่งเฉพาะข้อมูลการตรวจสอบสิทธิ์ License Key และสถานะอุปกรณ์ (1 คอม + 1 มือถือ) เพื่อป้องกันการนำรหัสไปใช้งานโดยไม่ได้รับอนุญาต</p><p>• คุณสามารถสำรองหรือลบข้อมูลทั้งหมดออกจากอุปกรณ์ได้เองตลอดเวลาผ่านฟังก์ชัน .boqbackup.json</p>';
+            } else {
+                title.innerText = 'ข้อกำหนดการใช้งานสิทธิ์ (License Terms)';
+                body.innerHTML = '<p>• 1 License Key อนุญาตให้ใช้งานได้สูงสุด <strong>1 คอมพิวเตอร์ + 1 โทรศัพท์มือถือ/แท็บเล็ต</strong> (สิทธิ์ตลอดชีพ ไม่มีค่าบริการรายเดือน)</p><p>• ห้ามนำ License Key ไปแจกจ่าย จำหน่ายต่อ หรือแชร์ใช้งานเกินจำนวนเครื่องที่กำหนด หากตรวจพบการละเมิด ระบบขอสงวนสิทธิ์ในการระงับรหัสดังกล่าว</p><p>• กรณีเปลี่ยนเครื่องคอมพิวเตอร์หรือมือถือเครื่องใหม่ สามารถติดต่อแอดมินทาง LINE <strong>@003iwzqt</strong> เพื่อขอรีเซ็ตสิทธิ์เครื่องเดิมได้ฟรีครับ</p>';
+            }
+            modal.classList.remove('hidden');
+        }
+
+        function closePolicyModal() {
+            const modal = document.getElementById('policyModal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        // Close modals on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeOrderModal();
+                closePolicyModal();
+            }
+        });
+
+        // Interactive Real-App Preview Tabs
+        function switchPreviewTab(tab) {
+            const tabs = ['pdf', 'region', 'ai', 'gantt'];
+            tabs.forEach(t => {
+                const btn = document.getElementById(`previewTab-${t}`);
+                const panel = document.getElementById(`previewPanel-${t}`);
+                if (!btn || !panel) return;
+                if (t === tab) {
+                    btn.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-prompt font-bold bg-amber-500 text-slate-950 shadow-md transition';
+                    panel.classList.remove('hidden');
+                } else {
+                    btn.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-prompt font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700 transition';
+                    panel.classList.add('hidden');
+                }
+            });
         }
 
         // Smooth scroll to Pricing
@@ -1431,13 +1968,37 @@
             }
         }
 
-        // Demo Interactive Calculator
+        // Demo Interactive Calculator (With 6 Thai Regions!)
         let currentGrade = 'standard';
+        let currentRegion = 'bkk';
         const gradeRates = {
             economy: 12000,
             standard: 15500,
             premium: 20000
         };
+        const regionConfigs = {
+            bkk: { name: 'กทม./ปริมณฑล', factor: 1.00 },
+            central: { name: 'กลาง/ตะวันออก', factor: 0.98 },
+            north: { name: 'ภาคเหนือ', factor: 0.95 },
+            isan: { name: 'ภาคอีสาน', factor: 0.94 },
+            south: { name: 'ภาคใต้', factor: 1.05 },
+            island: { name: 'เกาะ/พื้นที่พิเศษ', factor: 1.18 }
+        };
+
+        function setDemoRegion(regionKey) {
+            currentRegion = regionKey;
+            const keys = ['bkk', 'central', 'north', 'isan', 'south', 'island'];
+            keys.forEach(k => {
+                const btn = document.getElementById(`btnRegion${k.charAt(0).toUpperCase() + k.slice(1)}`);
+                if (!btn) return;
+                if (k === regionKey) {
+                    btn.className = 'py-2 px-2 rounded-xl border-2 border-sky-400 bg-sky-500/20 text-[11px] font-prompt text-sky-200 font-bold transition text-center';
+                } else {
+                    btn.className = 'py-2 px-2 rounded-xl border border-slate-600 bg-slate-700/60 text-[11px] font-prompt text-slate-300 hover:border-sky-400 transition text-center';
+                }
+            });
+            calculateDemoEstimate();
+        }
 
         function setGrade(grade) {
             currentGrade = grade;
@@ -1456,17 +2017,25 @@
         function calculateDemoEstimate() {
             const area = parseInt(document.getElementById('areaSlider').value);
             const marginPercent = parseInt(document.getElementById('marginSlider').value);
+            const reg = regionConfigs[currentRegion] || regionConfigs.bkk;
             
             document.getElementById('areaValueDisplay').innerText = `${area.toLocaleString()} ตร.ม.`;
             document.getElementById('marginDisplay').innerText = `${marginPercent}%`;
+            const regFactorEl = document.getElementById('regionFactorDisplay');
+            if (regFactorEl) regFactorEl.innerText = `${reg.name} (${reg.factor.toFixed(2)}x)`;
+            const regNameEl = document.getElementById('demoRegionName');
+            if (regNameEl) regNameEl.innerText = reg.name;
 
-            const baseRate = gradeRates[currentGrade];
-            const baseCost = area * baseRate;
+            const baseRate = gradeRates[currentGrade] * reg.factor;
+            const baseCost = Math.round(area * baseRate);
             const profit = Math.round(baseCost * (marginPercent / 100));
             const total = baseCost + profit;
+            const perSqm = Math.round(total / area);
 
             document.getElementById('demoTotalCost').innerText = `฿${total.toLocaleString()}`;
             document.getElementById('demoProfitAmount').innerText = `฿${profit.toLocaleString()}`;
+            const perSqmEl = document.getElementById('demoPerSqm');
+            if (perSqmEl) perSqmEl.innerText = `฿${perSqm.toLocaleString()}/ตร.ม.`;
 
             // Milestones breakdown: 15%, 25%, 25%, 25%, 10%
             const m1 = Math.round(total * 0.15);
@@ -1482,28 +2051,48 @@
             document.getElementById('m5').innerText = `฿${m5.toLocaleString()}`;
         }
 
-        // Realtime Countdown Timer Simulation
-        let countdownSeconds = (3 * 24 * 3600) + (8 * 3600) + (45 * 60);
-        function updateCountdown() {
-            if (countdownSeconds > 0) {
-                countdownSeconds--;
-                const days = Math.floor(countdownSeconds / (24 * 3600));
-                const hours = Math.floor((countdownSeconds % (24 * 3600)) / 3600);
-                const minutes = Math.floor((countdownSeconds % 3600) / 60);
-                const seconds = countdownSeconds % 60;
-                const display = `${String(days).padStart(2, '0')} วัน ${String(hours).padStart(2, '0')} ชม. ${String(minutes).padStart(2, '0')} นาที ${String(seconds).padStart(2, '0')} วินาที`;
-                const el = document.getElementById('countdownTimer');
-                if (el) el.innerText = display;
+        // Persistent Countdown Timer (does not reset on refresh)
+        const PROMO_END_KEY = 'boq_promo_end_ts_v1';
+        function getPromoEndTime() {
+            const defaultDurationMs = ((3 * 24 * 3600) + (8 * 3600) + (45 * 60)) * 1000;
+            try {
+                const saved = parseInt(localStorage.getItem(PROMO_END_KEY), 10);
+                if (saved && saved > Date.now() + 60000) {
+                    return saved;
+                }
+                const nextEnd = Date.now() + defaultDurationMs;
+                localStorage.setItem(PROMO_END_KEY, String(nextEnd));
+                return nextEnd;
+            } catch (e) {
+                return Date.now() + defaultDurationMs;
             }
         }
+        let promoEndTs = getPromoEndTime();
+
+        function updateCountdown() {
+            let diffSec = Math.floor((promoEndTs - Date.now()) / 1000);
+            if (diffSec <= 0) {
+                promoEndTs = Date.now() + ((2 * 24 * 3600) + (12 * 3600)) * 1000;
+                try { localStorage.setItem(PROMO_END_KEY, String(promoEndTs)); } catch (e) {}
+                diffSec = Math.floor((promoEndTs - Date.now()) / 1000);
+            }
+            const days = Math.floor(diffSec / (24 * 3600));
+            const hours = Math.floor((diffSec % (24 * 3600)) / 3600);
+            const minutes = Math.floor((diffSec % 3600) / 60);
+            const seconds = diffSec % 60;
+            const display = `${String(days).padStart(2, '0')} วัน ${String(hours).padStart(2, '0')} ชม. ${String(minutes).padStart(2, '0')} นาที ${String(seconds).padStart(2, '0')} วินาที`;
+            const el = document.getElementById('countdownTimer');
+            if (el) el.innerText = display;
+        }
+        updateCountdown();
         setInterval(updateCountdown, 1000);
 
-        // Social Proof Notifications Simulation
+        // Social Proof Notifications (Subtle & non-intrusive on desktop)
         const mockProofs = [
             { user: "คุณสมชาย (ผู้รับเหมา นนทบุรี)", action: "เพิ่งออกใบเสนอราคา BOQ สำเร็จ", time: "เมื่อ 2 นาทีที่แล้ว" },
             { user: "วิศวกรวีระ (บจก. เคพี คอนสตรัคชั่น)", action: "เพิ่งแบ่งงวดงานโครงการ 4.2 ล้านบาท", time: "เมื่อ 5 นาทีที่แล้ว" },
             { user: "ช่างวิชัย (งานสร้างบ้าน เชียงใหม่)", action: "เพิ่งสมัครสมาชิกแพ็กเกจ Pro ตลอดชีพ", time: "เมื่อ 8 นาทีที่แล้ว" },
-            { user: "คุณปิยะพร (สถาปนิก ขอนแก่น)", action: "กำลังเปิดใช้งานระบบคำนวณ BOQ", time: "เมื่อ 11 นาทีที่แล้ว" },
+            { user: "คุณปิยะพร (สถาปนิก ขอนแก่น)", action: "เพิ่งปรับฐานราคาโซนภาคอีสาน", time: "เมื่อ 11 นาทีที่แล้ว" },
             { user: "ช่างเอก (งานรีโนเวท กรุงเทพฯ)", action: "ส่งออกรายงานสรุปต้นทุนวัสดุ", time: "เมื่อไม่กี่วินาทีที่แล้ว" }
         ];
         let proofIdx = 0;
@@ -1523,16 +2112,16 @@
             setTimeout(() => {
                 toast.classList.remove('opacity-100', 'translate-y-0');
                 toast.classList.add('opacity-0', 'translate-y-10', 'pointer-events-none');
-            }, 5500);
+            }, 5000);
 
             proofIdx = (proofIdx + 1) % mockProofs.length;
         }
 
-        // Trigger social proof after 4 seconds, then repeat every 18 seconds
+        // Trigger social proof after 6 seconds, then repeat every 25 seconds
         setTimeout(() => {
             showSocialProof();
-            setInterval(showSocialProof, 18000);
-        }, 4000);
+            setInterval(showSocialProof, 25000);
+        }, 6000);
 
         // Run initial calculation
         calculateDemoEstimate();
